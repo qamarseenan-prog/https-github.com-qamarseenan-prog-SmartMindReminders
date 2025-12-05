@@ -1,0 +1,5 @@
+{
+  "name": "SmartMind Reminders",
+  "description": "An AI-powered reminder application that parses natural language to set tasks and schedules instantly.",
+  "requestFramePermissions": []
+}
